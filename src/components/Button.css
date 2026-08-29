@@ -5,6 +5,8 @@
     transition: 200ms;
     width: 15%;
     margin: 10px auto;
+    display: flex;
+    justify-content: center;
 }
 
 .button-style:hover {
